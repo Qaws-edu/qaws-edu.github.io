@@ -32,7 +32,7 @@ function mountPending(){
     +U().acard('اسألني ما تشاء، أنا معك')
     +'<div class="content"><section class="infocard exinfo"><div class="exrow"><span>المحادثة المباشرة</span><b>قريبًا</b></div></section>'
     +waBtn
-    +'<a class="ownerlink" href="#/ask-owner">دخول '+esc(cfg().ownerName)+'</a></div>'
+    +'</div>'
     +U().GROUND+U().nav('ask');
 }
 
@@ -153,7 +153,7 @@ function mountStudent(){
     +'<div class="minrow"><span>اسمك الذي تراه المعلّمة</span><input class="namein sm" id="chname" type="text" maxlength="20" value="'+esc(name)+'"></div>'
     +'<div class="chatbox" id="chbox"><div class="chatload">جارٍ فتح المحادثة…</div></div>'
     +'<div class="chatinput">'+mediaBar()+'<input class="namein" id="chtext" type="text" maxlength="500" placeholder="اكتب سؤالك هنا"><button class="chsend" id="chsend">أرسل</button><input type="file" id="chfile" accept="image/*" hidden>'+REC_BAR
-    +'<a class="ownerlink" href="#/ask-owner">دخول '+esc(cfg().ownerName)+'</a></div>'
+    +'</div>'
     +U().GROUND+U().nav('ask');
   const box=document.querySelector('#chbox');
   ensureFb().then(async ok=>{
