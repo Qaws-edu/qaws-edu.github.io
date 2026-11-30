@@ -2,13 +2,13 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // بريد مس أسماء (نفس الذي أُنشئ في Authentication)
+    // بريد ميس أسماء (نفس الذي أُنشئ في Authentication)
     function isOwner() {
       return request.auth != null
         && request.auth.token.email == 'asmaaboelftooh@gmail.com';
     }
 
-    // محتوى لوحة التحكم: المنشور يقرأه الجميع، ولا يكتب أحد إلا مس أسماء
+    // محتوى لوحة التحكم: المنشور يقرأه الجميع، ولا يكتب أحد إلا ميس أسماء
     match /cmsLive/{docId} {
       allow read: if true;
       allow create, update, delete: if isOwner();
