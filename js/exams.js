@@ -159,7 +159,7 @@ function unlocked(){ return sessionStorage.getItem('qaws-admin')==='1'; }
 function mountAdmin(){
   clearTimer();
   if(!unlocked()){
-    /* بعد اكتمال فايربيس: الدخول بحساب مس أسماء نفسه. قبله: كود محلي (بصمته في config). */
+    /* بعد اكتمال فايربيس: الدخول بحساب ميس أسماء نفسه. قبله: كود محلي (بصمته في config). */
     const fbReady = window.QawsChat && QawsChat.fbConfigured && QawsChat.fbConfigured();
     if(fbReady){
       appEl().innerHTML=U().header({back:'#/exams', title:'دخول المعلّمة'})
