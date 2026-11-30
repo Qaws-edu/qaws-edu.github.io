@@ -2,7 +2,7 @@
    تقرأ وثائق cmsLive/site وcmsLive/data من Firestore عبر REST (بدون تحميل أي SDK،
    حتى لا تتعارض مع تهيئة الشات)، وتطبّعها على الصفحة والبيانات:
    - site: نصوص بمحددات CSS، استبدالات نصية عامة، صور، CSS مخصص، إخفاء أقسام، كتل HTML مضافة
-   - data: تعديل المراحل/الوحدات/الدروس/اختبارات الوحدات، بنك الاختبارات، عبارات مس أسماء
+   - data: تعديل المراحل/الوحدات/الدروس/اختبارات الوحدات، بنك الاختبارات، عبارات ميس أسماء
    معاينة المسودة: ?cmspreview=1 تقرأ cmsDraft (للمعلّمة المسجّلة من اللوحة على نفس المتصفح).
    لو القراءة فشلت يعمل الموقع بالمحتوى الأصلي بدون أي تغيير. */
 (function(){
@@ -146,7 +146,7 @@ function applyData(ov){
     EX.push({id:ae.id,title:ae.title,stage:ae.stage||'',minutes:ae.minutes||5,questions:ae.questions||[]});
   });
 
-  /* عبارات مس أسماء */
+  /* عبارات ميس أسماء */
   if(ov.pools&&window.AsmaaPools){
     for(var k in ov.pools){
       if(Object.prototype.hasOwnProperty.call(ov.pools,k)&&Array.isArray(ov.pools[k])&&ov.pools[k].length)
