@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ملازم وأغلفة مس أسماء | قَوْس</title><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#146F86">
+<title>ملازم وأغلفة ميس أسماء | قَوْس</title><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#146F86">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&family=Almarai:wght@400;700;800&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Reem+Kufi:wght@400;700&family=Changa:wght@400;700;800&family=El+Messiri:wght@400;600;700&family=Harmattan:wght@400;700&family=Readex+Pro:wght@400;600;700&family=Baloo+Bhaijaan+2:wght@400;700;800&family=Markazi+Text:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Lemonada:wght@400;700&family=Scheherazade+New:wght@400;700&family=Mada:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -134,9 +134,9 @@ textarea{min-height:64px;resize:vertical}
 </style>
 </head>
 <body data-tab="ed">
-<div id="gate"><div><h2>ملازم وأغلفة مس أسماء</h2><p id="gmsg">جارٍ التحقق من تسجيل الدخول…</p><a id="glink" href="../admin.html" style="display:none">الدخول من لوحة التحكم</a></div></div>
+<div id="gate"><div><h2>ملازم وأغلفة ميس أسماء</h2><p id="gmsg">جارٍ التحقق من تسجيل الدخول…</p><a id="glink" href="../admin.html" style="display:none">الدخول من لوحة التحكم</a></div></div>
 <div id="app">
- <div class="top"><b><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-left:6px"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>ملازم وأغلفة مس أسماء</b><button id="bBack" onclick="location.href='../admin.html'">لوحة التحكم</button><button id="bSite" onclick="location.href='../index.html'">الموقع</button>
+ <div class="top"><b><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-left:6px"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>ملازم وأغلفة ميس أسماء</b><button id="bBack" onclick="location.href='../admin.html'">لوحة التحكم</button><button id="bSite" onclick="location.href='../index.html'">الموقع</button>
   <button id="bNew">ملزمة جديدة</button><button id="bFile">حفظ/فتح ملف</button><button class="pdf" id="bPdf">تصدير PDF</button></div>
  <div class="tabs"><button data-t="ed" class="on">التحرير</button><button data-t="de">التصميم والفوتر</button><button data-t="pv">المعاينة</button></div>
  <div class="main"><div id="ed"></div><div id="pv"></div></div>
@@ -152,7 +152,7 @@ textarea{min-height:64px;resize:vertical}
 (function(){var g=document.getElementById('gate'),m=document.getElementById('gmsg'),l=document.getElementById('glink');
 function deny(t){m.textContent=t;l.style.display='inline-block';g.style.display='flex'}
 try{var C=window.QAWS_CONFIG;var OWN=(C.ownerEmail||'').toLowerCase();firebase.initializeApp(C.firebase);
-firebase.auth().onAuthStateChanged(function(u){if(u&&!u.isAnonymous&&(u.email||'').toLowerCase()===OWN)g.style.display='none';else deny('هذه الصفحة خاصة بمس أسماء فقط. سجّلي الدخول من لوحة التحكم ثم ارجعي إليها.')})}
+firebase.auth().onAuthStateChanged(function(u){if(u&&!u.isAnonymous&&(u.email||'').toLowerCase()===OWN)g.style.display='none';else deny('هذه الصفحة خاصة بميس أسماء فقط. سجّلي الدخول من لوحة التحكم ثم ارجعي إليها.')})}
 catch(e){deny('تعذّر التحقق من الدخول. تأكدي من الاتصال بالإنترنت ثم أعيدي المحاولة.')}
 setTimeout(function(){if(g.style.display!=='none'&&m.textContent.indexOf('جارٍ')===0)deny('تعذّر التحقق من الدخول. تأكدي من الاتصال بالإنترنت ثم أعيدي المحاولة.')},12000)})();
 </script>
@@ -170,7 +170,7 @@ const ad=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
 const hl=s=>esc(s).replace(/\*(.+?)\*/g,'<span class="hl">$1</span>');
 let S,cur=0,sel=-1,view='ed';
 function sample(){return{v:1,
- meta:{header:'ملزمة المراجعة | *قَوْس* مع مس أسماء',cover:true,kicker:'منصة قَوْس لتعليم اللغة العربية',title1:'ملزمة المراجعة',title2:'اللغة العربية',teacher:'مس أسماء',role:'مدرسة اللغة العربية',lab:'ملزمة',coverImg:POSEDIR+'asmaa-full.png',deco:true,cdeco:true,cb1:'',cb2:'',cbm:'',cbAng:'160',imgW:70,imgY:0},
+ meta:{header:'ملزمة المراجعة | *قَوْس* مع ميس أسماء',cover:true,kicker:'منصة قَوْس لتعليم اللغة العربية',title1:'ملزمة المراجعة',title2:'اللغة العربية',teacher:'ميس أسماء',role:'مدرسة اللغة العربية',lab:'ملزمة',coverImg:POSEDIR+'asmaa-full.png',deco:true,cdeco:true,cb1:'',cb2:'',cbm:'',cbAng:'160',imgW:70,imgY:0},
  th:{pri:'#1F8FA6',pri2:'#146F86',acc:'#2e9e63',bg:'#ffffff',ink:'#1b2430',soft:'#e3f4f7',f:'Cairo',fh:'Cairo',fs:14},
  ft:{phone:'01281938078',showPhone:true,showQr:true,qr:QR,label:'تعلّمي وتدرّبي على موقع قَوْس: qaws-edu.github.io',pageNo:true},
  numMode:'page',
@@ -265,7 +265,7 @@ function renderDe(){const t=S.th,m=S.meta,f=S.ft;const T=(l,o,k)=>`<label class=
  <div class="row"><div><label class="f">نوع الخلفية</label><select data-o="meta" data-k="cbm"><option value="" ${m.cbm!=='solid'?'selected':''}>تدرج لونين</option><option value="solid" ${m.cbm==='solid'?'selected':''}>لون واحد</option></select></div><div><label class="f">اتجاه التدرج</label><select data-o="meta" data-k="cbAng">${[['160','مائل (الافتراضي)'],['180','من أعلى لأسفل'],['0','من أسفل لأعلى'],['90','من اليسار لليمين'],['270','من اليمين لليسار'],['135','قطري'],['225','قطري معكوس'],['radial','دائري من المنتصف']].map(o=>`<option value="${o[0]}" ${(m.cbAng||'160')===o[0]?'selected':''}>${o[1]}</option>`).join('')}</select></div></div>
  <div class="row"><div><label class="f">اللون الأول</label><input type="color" style="width:100%;height:38px" data-o="meta" data-k="cb1" value="${m.cb1||t.pri}"></div><div><label class="f">اللون الثاني</label><input type="color" style="width:100%;height:38px" data-o="meta" data-k="cb2" value="${m.cb2||t.pri2}"></div></div><div class="row" style="margin-top:6px"><button class="mini" data-act="rstcb">رجوع للون الملزمة</button></div>
  <label class="f">حجم صورة الغلاف</label><input type="range" min="30" max="100" data-o="meta" data-k="imgW" data-n="1" value="${m.imgW||70}" style="width:100%"><label class="f">مكان الصورة (أعلى / أسفل)</label><input type="range" min="-250" max="120" data-o="meta" data-k="imgY" data-n="1" value="${m.imgY||0}" style="width:100%">
- <label class="f">اختاري صورة مس أسماء على الغلاف</label><div class="poses">${POSES.map(p=>`<button data-pose="${p[0]}" class="${(p[0]?POSEDIR+p[0]:'')===(m.coverImg||'')?'on':''}">${p[0]?`<img src="${POSEDIR}${p[0]}" alt="">`:'<span>بدون</span>'}<small>${p[1]}</small></button>`).join('')}</div>
+ <label class="f">اختاري صورة ميس أسماء على الغلاف</label><div class="poses">${POSES.map(p=>`<button data-pose="${p[0]}" class="${(p[0]?POSEDIR+p[0]:'')===(m.coverImg||'')?'on':''}">${p[0]?`<img src="${POSEDIR}${p[0]}" alt="">`:'<span>بدون</span>'}<small>${p[1]}</small></button>`).join('')}</div>
  <div class="row" style="margin-top:8px"><button class="mini" data-act="pickcover">${m.coverImg?'تغيير صورة الغلاف':'إضافة صورة الغلاف'}</button>${m.coverImg?'<button class="mini del" data-act="rmcover">حذف الصورة</button>':''}</div></div>
  <div class="pan"><h3>الرقم و QR في كل صفحة</h3><label class="f"><input type="checkbox" data-o="ft" data-k="showPhone" ${f.showPhone?'checked':''}> أظهر رقم التليفون</label>${T('الرقم','ft','phone')}${T('النص بجانب الرقم','ft','label')}
  <label class="f"><input type="checkbox" data-o="ft" data-k="showQr" ${f.showQr?'checked':''}> أظهر رمز QR</label><div class="row" style="margin-top:6px"><button class="mini" data-act="pickqr">تغيير صورة QR</button><button class="mini" data-act="resetqr">رجوع لرمز مستر يوسف</button></div>
