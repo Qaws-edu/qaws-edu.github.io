@@ -88,7 +88,7 @@ const NAV_ICONS = {
 const ASK_ICON='<svg viewBox="0 0 24 24"><path d="M12 3 C6.5 3 3 6.6 3 10.7 C3 14.8 6.5 18.4 12 18.4 C13 18.4 14 18.3 14.9 18 L19 20 L18.2 16.2 C20 14.9 21 12.9 21 10.7 C21 6.6 17.5 3 12 3 z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>';
 function nav(active){
   const t=[['home','#/','الرئيسية'],['stages','#/stages','المراحل'],['exams','#/exams','الاختبارات'],['progress','#/progress','تقدّمي'],['parent','#/parent','متابعة']];
-  const fab = active==='ask' ? '' : '<a class="askfab" href="#/ask" title="اسأل مس أسماء">'+ASK_ICON+'</a>';
+  const fab = active==='ask' ? '' : '<a class="askfab" href="#/ask" title="اسأل ميس أسماء">'+ASK_ICON+'</a>';
   return fab+'<nav class="tabbar">'+t.map(x=>'<a class="tab'+(x[0]===active?' on':'')+'" href="'+x[1]+'">'+NAV_ICONS[x[0]]+'<span>'+x[2]+'</span></a>').join('')+'</nav>';
 }
 const BAND = '<section class="aband"></section>';
@@ -123,7 +123,7 @@ function applyTheme(routeSi){
 function prepWelcome(then){
   const ov = document.createElement('div');
   ov.className='overlay';
-  ov.innerHTML = '<div class="celebrate prepwelcome"><img class="asmaa" src="assets/asmaa/asmaa-full.png?v=20261128-6" alt="مس أسماء">'
+  ov.innerHTML = '<div class="celebrate prepwelcome"><img class="asmaa" src="assets/asmaa/asmaa-full.png?v=20261128-6" alt="ميس أسماء">'
     +'<h2>أهلًا بيك من جديد في قوس!</h2><p>كبرت، وكبرت معاك أحلامك وطموحاتك .. وحان وقت رحلة جديدة من المعرفة والإنجاز.</p>'
     +'<button class="cta green">نكبر معك، ونتعلم معاً</button></div>';
   document.body.appendChild(ov);
@@ -342,11 +342,11 @@ function vProfiles(){
   +'<a class="cta blue" href="#/profile-edit">تعديل الملف</a><div id="ownerpanel"></div><div id="accbox"></div></section>'+contactBox()
   +GROUND+nav('');
 }
-/* زر لوحة التحكم: يظهر فقط لو الجلسة الحالية هي حساب مس أسماء (والحماية الفعلية في قواعد فايربيس) */
+/* زر لوحة التحكم: يظهر فقط لو الجلسة الحالية هي حساب ميس أسماء (والحماية الفعلية في قواعد فايربيس) */
 function contactBox(){
   var C=window.QAWS_CONFIG||{},ph=String(C.phone||'').replace(/[^0-9]/g,''),wa=String(C.whatsapp||'').replace(/[^0-9]/g,'');
   if(!ph&&!wa) return '';
-  return '<section class="content contactbox"><h3 style="text-align:center;margin-top:6px">تواصل مع '+(C.ownerName||'مس أسماء')+'</h3>'
+  return '<section class="content contactbox"><h3 style="text-align:center;margin-top:6px">تواصل مع '+(C.ownerName||'ميس أسماء')+'</h3>'
     +(ph?'<a class="cta blue" href="tel:+2'+ph+'">اتصال: '+ph+'</a>':'')
     +(wa?'<a class="cta green" target="_blank" rel="noopener" href="https://wa.me/'+wa+'">واتساب</a>':'')+'</section>';
 }
