@@ -90,7 +90,7 @@ var SITE_SLOTS=[
   {sel:'.tiles3 .tile3:nth-child(2) p',label:'بطاقة ٢: الوصف'},
   {sel:'.tiles3 .tile3:nth-child(3) h3',label:'بطاقة ٣: العنوان'},
   {sel:'.tiles3 .tile3:nth-child(3) p',label:'بطاقة ٣: الوصف'},
-  {sel:'.acard .abub',label:'فقاعة مس أسماء بجانب صورتها'},
+  {sel:'.acard .abub',label:'فقاعة ميس أسماء بجانب صورتها'},
   {sel:'.tabbar .tab:nth-child(1) span',label:'القائمة السفلية: تبويب ١'},
   {sel:'.tabbar .tab:nth-child(2) span',label:'القائمة السفلية: تبويب ٢'},
   {sel:'.tabbar .tab:nth-child(3) span',label:'القائمة السفلية: تبويب ٣'},
@@ -104,17 +104,17 @@ var SITE_SLOTS=[
   {sel:'footer .mini',label:'اسم الموقع في التذييل'}
 ];
 var IMG_SLOTS=[
-  {sel:'.acard .aimg',label:'صورة مس أسماء في البطاقات'},
+  {sel:'.acard .aimg',label:'صورة ميس أسماء في البطاقات'},
   {sel:'.companion .c-img',label:'صورة المرافقة المتحركة'},
   {sel:'.celebrate .asmaa',label:'صورة الاحتفال بعد الإنجاز'},
-  {sel:'#asmaa',label:'صورة مس أسماء في لعبة الحروف'}
+  {sel:'#asmaa',label:'صورة ميس أسماء في لعبة الحروف'}
 ];
 var HIDE_PRESETS=[
   {sel:'.path',label:'قسم «طريق المغامرة» (الرئيسية)'},
   {sel:'.cards',label:'قسم «ماذا سنتعلّم؟» (الرئيسية)'},
   {sel:'.aband.scene',label:'قوس قزح (الرئيسية)'},
-  {sel:'.acard',label:'بطاقة مس أسماء بصورتها'},
-  {sel:'.askfab',label:'زر «اسأل مس أسماء» العائم'},
+  {sel:'.acard',label:'بطاقة ميس أسماء بصورتها'},
+  {sel:'.askfab',label:'زر «اسأل ميس أسماء» العائم'},
   {sel:'.tabbar .tab:nth-child(3)',label:'تبويب «الاختبارات» من القائمة'},
   {sel:'.gbtn',label:'زر لعبة الحروف داخل الدرس'},
   {sel:'.video-slot',label:'مكان الفيديو/النشاط في الدروس'}
@@ -582,7 +582,7 @@ function openExamEditor(e){
   };
 }
 
-/* ---------- تبويب عبارات مس أسماء ---------- */
+/* ---------- تبويب عبارات ميس أسماء ---------- */
 var POOL_LABELS={
   home:'الرئيسية: ترحيب',homeGo:'الرئيسية: توجيه للبدء',
   stages:'صفحة المراحل',stagesGo:'صفحة المراحل: توجيه',
@@ -596,7 +596,7 @@ var POOL_LABELS={
 };
 function vPools(){
   var base=window.AsmaaPools||{};
-  var h='<div class="adm-card"><h2>عبارات مس أسماء المتحركة</h2><div class="adm-hint">كل سطر عبارة، وتظهر إحداها عشوائيًا. اتركي الخانة فارغة ليعود الأصل.</div>';
+  var h='<div class="adm-card"><h2>عبارات ميس أسماء المتحركة</h2><div class="adm-hint">كل سطر عبارة، وتظهر إحداها عشوائيًا. اتركي الخانة فارغة ليعود الأصل.</div>';
   Object.keys(POOL_LABELS).forEach(function(k){
     var cur=data.pools[k]||base[k]||[];
     h+='<h3>'+esc(POOL_LABELS[k])+'</h3><textarea class="adm-in" data-pool="'+k+'">'+esc(cur.join('\n'))+'</textarea>';
@@ -636,7 +636,7 @@ function bindHistory(){
 }
 
 /* ---------- الواجهة المبسّطة: الرئيسية + الأقسام الكبيرة ---------- */
-var TITLES={home:'الرئيسية',videos:'فيديوهات الدروس',explain:'شروحات الدروس',exams:'الأسئلة والاختبارات',stages:'المراحل والدروس',content:'محتوى الموقع',texts:'النصوص',look:'الواجهة والألوان',imgs:'الصور',pools:'عبارات مس أسماء',students:'الطلاب والإعلانات',history:'السجل والتراجع'};
+var TITLES={home:'الرئيسية',videos:'فيديوهات الدروس',explain:'شروحات الدروس',exams:'الأسئلة والاختبارات',stages:'المراحل والدروس',content:'محتوى الموقع',texts:'النصوص',look:'الواجهة والألوان',imgs:'الصور',pools:'عبارات ميس أسماء',students:'الطلاب والإعلانات',history:'السجل والتراجع'};
 var ICO={"video": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"3\"/><path d=\"M10 9.5v5l4.5-2.5z\"/>", "q": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7\"/><path d=\"M12 17h.01\"/>", "book": "<path d=\"M3 5.5C5 4.5 8 4.5 12 6.5c4-2 7-2 9-1v13c-2-1-5-1-9 1-4-2-7-2-9-1z\"/><path d=\"M12 6.5v13\"/>", "layers": "<path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 12.5l9 5 9-5\"/><path d=\"M3 16.5l9 5 9-5\"/>", "file": "<path d=\"M6 3h9l4 4v14H6z\"/><path d=\"M14 3v5h5\"/><path d=\"M9 13h7M9 17h7\"/>", "users": "<circle cx=\"9\" cy=\"8\" r=\"3.2\"/><path d=\"M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5\"/><circle cx=\"17\" cy=\"9\" r=\"2.4\"/><path d=\"M17 14.5c2.4 0 4 1.7 4 4\"/>", "undo": "<path d=\"M9 7L4 12l5 5\"/><path d=\"M4 12h10a6 6 0 0 1 0 12\" transform=\"translate(0 -4)\"/>", "text": "<path d=\"M5 6h14M12 6v13M9 19h6\"/>", "image": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"3\"/><circle cx=\"9\" cy=\"10\" r=\"1.8\"/><path d=\"M4 18l5-5 4 4 3-3 4 4\"/>", "sliders": "<path d=\"M4 7h10M18 7h2M4 17h2M10 17h10\"/><circle cx=\"16\" cy=\"7\" r=\"2\"/><circle cx=\"8\" cy=\"17\" r=\"2\"/>", "chat": "<path d=\"M4 5h16v11H9l-5 4z\"/>", "home": "<path d=\"M4 11l8-7 8 7v9H4z\"/><path d=\"M10 20v-6h4v6\"/>", "moon": "<path d=\"M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z\"/>"};
 function ico(k){return '<svg class="adm-ico" viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICO[k]||'')+'</svg>';}
 var TILES=[
@@ -683,7 +683,7 @@ function lessonList(kind){
 }
 var NEWV={
   home:{v:function(){
-    return '<div class="adm-hello">أهلًا مس أسماء<small>اختاري ما تريدين تعديله. بعد التعديل اضغطي «نشر» ليظهر للطلاب.</small></div>'
+    return '<div class="adm-hello">أهلًا ميس أسماء<small>اختاري ما تريدين تعديله. بعد التعديل اضغطي «نشر» ليظهر للطلاب.</small></div>'
       +'<div class="adm-tiles">'+TILES.map(function(t){return '<button class="adm-tile" data-tab="'+t[0]+'"><span class="ic">'+ico(t[1])+'</span><b>'+t[2]+'</b><small>'+t[3]+'</small></button>';}).join('')+'<a class="adm-tile link" href="admin/molzama.html"><span class="ic">'+ico('book')+'</span><b>ملازم وأغلفة</b><small>صمّمي ملزمة أو غلاف</small></a></div>'
       +'<div class="adm-actions"><button class="adm-btn green" id="pub">نشر التعديلات</button><button class="adm-btn blue" id="prev">معاينة</button><button class="adm-btn gray" id="out">تسجيل الخروج</button></div>';
   },b:function(){}},
@@ -699,7 +699,7 @@ var NEWV={
       document.querySelectorAll('[data-exp]').forEach(function(t){t.onchange=function(){lessonPatch(L[+t.dataset.exp]).body=t.value;dirty=true;msg('تم. اضغطي نشر ليظهر');};});
     }},
   content:{v:function(){
-    return '<div class="adm-tiles">'+['texts','imgs','look','pools'].map(function(k){var d={texts:['text','النصوص','غيّري أي كلمة في الموقع'],imgs:['image','الصور','بدّلي الصور'],look:['sliders','الواجهة والألوان','إخفاء أقسام وألوان'],pools:['chat','عبارات مس أسماء','جمل الشخصية المتحركة']}[k];return '<button class="adm-tile" data-tab="'+k+'"><span class="ic">'+ico(d[0])+'</span><b>'+d[1]+'</b><small>'+d[2]+'</small></button>';}).join('')+'</div>';
+    return '<div class="adm-tiles">'+['texts','imgs','look','pools'].map(function(k){var d={texts:['text','النصوص','غيّري أي كلمة في الموقع'],imgs:['image','الصور','بدّلي الصور'],look:['sliders','الواجهة والألوان','إخفاء أقسام وألوان'],pools:['chat','عبارات ميس أسماء','جمل الشخصية المتحركة']}[k];return '<button class="adm-tile" data-tab="'+k+'"><span class="ic">'+ico(d[0])+'</span><b>'+d[1]+'</b><small>'+d[2]+'</small></button>';}).join('')+'</div>';
   },b:function(){}},
   students:{v:function(){
     return '<div class="adm-card"><h2>إعلان لكل الطلاب</h2><div class="adm-hint">يصل كإشعار في جرس الموقع فورًا (بدون الحاجة لنشر).</div>'
@@ -732,7 +732,7 @@ function applyTheme(m){document.documentElement.setAttribute('data-theme',m);try
 (function(){var m='';try{m=localStorage.getItem('qaws-theme')||'';}catch(e){}if(!m)m=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';document.documentElement.setAttribute('data-theme',m);})();
 
 /* ---------- الهيكل العام ---------- */
-var TABS=[['texts','النصوص'],['look','الواجهة والألوان'],['imgs','الصور'],['stages','المراحل والدروس'],['exams','الاختبارات'],['pools','عبارات مس أسماء'],['history','سجل النشر']];
+var TABS=[['texts','النصوص'],['look','الواجهة والألوان'],['imgs','الصور'],['stages','المراحل والدروس'],['exams','الاختبارات'],['pools','عبارات ميس أسماء'],['history','سجل النشر']];
 function render(){
   var body='';
   if(tab==='texts')body=vTexts();
